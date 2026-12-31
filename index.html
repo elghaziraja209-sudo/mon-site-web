@@ -1,143 +1,129 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="fontawesome/fontawesome-free-7.3.1-web/css/all.min.css">
-  <title>Mon site</title>
-</head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+ <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <title>TP 2</title>
+</head>
 <body>
-
-  <header>
-    <h1><i class="fa-solid fa-globe" style="color: rgb(221, 138, 240);"></i>Raja Elghazi</h1>
-    <nav>
-      <ul>
-        <li><a href="#accueil"><i class="fa-notdog fa-solid fa-user"></i>Accueil</a></li>
-        <li><a href="#modules"> <i class="fa-solid fa-memory"></i>Modules</a></li>
-        <li><a href="#projets"> <i class="fa-solid fa-diagram-project"></i>Projets</a></li>
-        <li><a href="#contact"> <i class="fa-solid fa-phone"></i>Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-
-    <section id="accueil" class="hero">
-      <div>
-        <h2>Étudiant en <br>Développement <br>Digital, 1ère année</h2><br>
-        <p>
-          J'apprends à construire des sites web, des applications et des bases de <br>données.
-          Voici ce que j'ai appris et les projets que j'ai réalisés.
-        </p>
-        
-      </div>
-      <pre class="code"><code>&lt;h1&gt;Bonjour, monde !&lt;/h1&gt;
-
-let niveau = "1ère année";
-console.log("En route !");</code></pre>
-    </section>
-   <div class="button"><a href="#projets"><button type="button">Voir mes projets</button></a></div> 
-
-   <section id="modules" class="modules">
-      <h3>Ce que j'apprends</h3>
-  <div class="card1">
-      <div class="card">
-        <h4>HTML &amp; CSS</h4>
-        <p>Structurer une page, la mettre en forme et la rendre responsive avec les media queries.</p>
-      </div>
-
-      <div class="card">
-        <h4>JavaScript</h4>
-        <p>Variables, conditions, boucles, fonctions et manipulation du DOM.</p>
-      </div>
-
-      <div class="card">
-        <h4>Algorithmique</h4>
-        <p>Penser un problème étape par étape avant d'écrire le code.</p>
-      </div>
-
-      <div class="card">
-        <h4>Bases de données</h4>
-        <p>Modéliser des données et écrire des requêtes SQL simples.</p>
-      </div>
-
-      <div class="card">
-        <h4>Git et GitHub</h4>
-        <p>Versionner son code et travailler en équipe.</p>
-      </div>
-
-      <div class="card">
-        <h4>Communication</h4>
-        <p>Présenter un projet à l'oral et rédiger clairement.</p>
-      </div>
-      </div>
-    </section>
-
-    <section id="projets" class="projets">
-      <h3>Mes projets</h3>
-     <div class="card2">
-      <div class="carde">
-        <h4>Page de présentation</h4>
-        <p>Une page personnelle en HTML et CSS.</p>
-        <ul class="ul">
-          <li>HTLML</li>
-          <li>CSS</li>
-        
+    <!--------------------------------------navbar--------------------------------------->
+   
+<nav class="navbar navbar-expand-lg bg-dark fixed-top">
+    <div class="container-fluid">
+        <a href="#" class="navbar-brand text-info fs-4 fw-bold fst-italic">Elghazi Raja</a>
+        <ul class="navbar-nav ">
+            <li class="nav-item">
+                <a href="#" class="nav-link fs-5 fw-bold text-white">Projets</a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link fs-5 fw-bold text-white">Compétences</a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link fs-5 fw-bold text-white">Contact</a>
+            </li>
         </ul>
-      </div>
+    </div>
+</nav>
 
-      <div class="carde">
-        <h4>Calculatrice</h4>
-        <p>Une calculatrice interactive.</p>
-        <ul class="ul">
-          <li>JavaScript</li>
-          
-        </ul>
-      </div>
+   <!-------main-------------------------------------------------------------------------->
+   <main class="condainer-fluid mt-4">
+   <div class="row   shadow-5 rounded-3" style="height: 400px;">
+    <div class=" col-lg-6  rounded-3 p-5   " >
+      <h2 class="text-capitalize text-center">Je conçois des sites clairs et rapides.</h2>
+       <p class="mt-4 lead  text-center">Je m’appelle Elghazi Raja, développeur web. J’aide les indépendants et les petites entreprises à se présenter en ligne.</p>
+            <a href="#projet"><button class="btn btn-info mt-4  " >Voir mes projets</button></a>
+    </div>
+    <div class=" col-lg-6 pt-5 " >
+       <img   class=" img-fluid  rounded-5  h-75 w-75 m-0 shadow-lg " src="imag1.jpeg " >
+       </div>
+    </div>
+    <!-----------------les cards--------------------------------------------------------------->
+<div class="container " id="projet" >
+    <div > <h3  class="fst-italic bg-dark rounded-2 text-center w-25 p-2 text-white shadow">projets</h3>
+    <div class="row g-5 ">
+ <!-----card1------>
+ <div class="col-lg-4">
+    <div class="card "></div>
+    <div class="card-header"><a href="index.html"><img  class=" img-thumbnail shadow"src="image.png" class="img rounded-1 w-50 h-25 "></a></div>
+    <div class="card-body mt-2"><h4 class="text-center">Boutique d'artisan</h4></div>
+    <div class="card-footer"><p class="lead text-center">Catalogue de produits avec fiches détaillées et commande par message</p></div>
+</div>
+ <!-----card2------>
+ <div class="col-lg-4 ">
+    <div class="card"></div>
+    <div class="card-header"><a href="site.html"><img  class="img-thumbnail shadow-lg"src="imagee.png" class="img rounded-1 w-50 h-25 "></a></div>
+    <div class="card-body mt-2"><h4 class="text-center">Site d'un restaurant</h4></div>
+    <div class="card-footer"><p class="lead text-center">Menu en ligne et demeande de réservation,pensés d'abord pour le mobile.</p></div>
+ </div>
+    <!-----card3------>
+<div class="col-lg-4">
+    <div class="card "></div>
+    <div class="card-header"><a href="1.html"><img  class=" img-thumbnail shadow "src="imag.png" class="img rounded-1 w-60 "></a></div>
+    <div class="card-body mt-2"><h4 class="text-center">Application de taches </h4></div>
+    <div class="card-footer"><p class="lead text-center">Liste de tâches en JavaScript,avec filtres et sauvegarde locale.</p>
+    
+    </div>
+    </div>
+    </div>
+    </div>
+<!-----list--------------------------------------------------------------->
+<div >
+    <h3 class="fst-italic bg-dark shadow rounded-2 text-center w-25 p-2 text-white">Compétance</h3>
+    <ul class=" list-group list-group-horizontal  mt-2" >
+        <li class="list-group-item ">HTML</li>
+        <li class="list-group-item">CSS</li>
+        <li class="list-group-item">bootstrap</li>
+        <li class="list-group-item">Figm</li>
+        <li class="list-group-item">JavaScript</li>
+        <li class="list-group-item">PHP</li>
+        <li class="list-group-item">Git</li>
+    </ul>
+</div>
+<!------------projet------------------------------------------------->
+<div class="bg-info  text-white mt-3 p-4 rounded-4">
+    <h3 >Parlons de votre projet</h3>
+    <p class="lead">Ecrivez-moi en quelques lignes ce dont vous avez besoin</p>
+    <a  href="mailto:elghaziraja19@gmail.com"  class="btn btn-dark">Envoyer un e-mail</a>
+</div>
 
-      <div class="carde">
-        <h4>Liste de tâches</h4>
-        <p>Ajouter, cocher et supprimer des tâches.</p>
-        <ul class="ul">
-          <li>JavaScript</li>
-          <li>DOM</li>
-        
-        </ul>
-      </div>
-      </div>
-    </section>
-
-    <section id="contact" class="contact">
-      <h3>Me contacter</h3>
-      <div class="contact1">
-      <form action="#" method="post">
-        <p>
-          <label for="nom">Nom</label><br>
-          <input class="input" type="text" id="nom" name="nom">
-        </p>
-
-        <p>
-          <label for="email">Email</label><br>
-          <input class="input" type="email" id="email" name="email">
-        </p>
-
-        <p>
-          <label for="message">Message</label><br>
-          <textarea class="input" id="message" name="message" rows="6"></textarea><br>
-         
-        </p>
-        
-      </form>
-      </div>
-      <div class="button1">  <button  type="submit">Envoyer</button></div>
-    </section>
-
+</div>
   </main>
+  <!--------------footer---------------------------------------->
+  <footer class="container-fluid bg-dark text-white mt-4 p-4 rounded-4 ">
+    <div class="row">
+        <div class="col-lg-6"><h4>un projet rn tête ?</h4>
+            <button class="btn btn-info">Ecrivez-moi</button>
+        </div>
+        <div class="col-lg-3">
+            <h5>Navigation</h5>
+            <ul class="list-group">
+                <li class="list-group"><a href="" class="text-decoration-none text-white lead">Projets</a></li>
+                <li class="list-group"><a href="" class="text-decoration-none text-white lead">Compétences</a></li>
+                <li class="list-group"><a href="" class="text-decoration-none text-white lead">Contact</a></li>
+            </ul>
+        </div>
+        <div class="col-lg-3">
+            <h5>Me suivre</h5>
+            <ul class="list-group">
+                <li class="list-group"><a href="" class="text-decoration-none text-white lead">GitHub</a></li>
+                <li class="list-group"><a href="" class="text-decoration-none text-white lead">LinkedIn</a></li>
+                <li class="list-group"><a href="" class="text-decoration-none text-white lead">Instagram</a></li>
+            </ul>
 
-  <footer>
-    <p>© 2026 – Raja Elghazi · Développement Digital</p>
+
+        </div>
+
+    </div>
+    <hr>
+
+© 2026 Elghazi Raja
+
+<a href="tp1.html" class="btn text-white float-end  ">
+    Retour en haut
+</a>
   </footer>
-
+    <script src="bootstrap-5.3.9-dist/js/bootstrap.min.js"></script>
 </body>
 </html>
